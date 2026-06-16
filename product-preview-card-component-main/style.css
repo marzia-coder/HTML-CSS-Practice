@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(30, 38%, 92%);
+}
+
+.container{
+    width: 600px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+   
+    
+}
+
+
+.image img{
+    width: 100%;
+    height: 100%;
+}
+
+.page{
+    padding:28px;    
+}
+.page span{
+    color:  hsl(228, 12%, 48%);
+    font-size: 16px;
+    margin-bottom: 40px;
+    letter-spacing: 2.5px;
+}
+
+.page h2{
+    margin-top: 20px;
+    font-size: 36px;
+    font-weight:900;
+    margin-bottom: 24px;
+}
+.page .text{
+    margin-bottom: 24px;
+    color:  hsl(228, 12%, 48%);
+    line-height: 1.4em;
+    font-size: 18px;
+}
+.cart{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    
+   
+}
+.cart .no1{
+    color: hsl(158, 36%, 37%);
+    font-weight: bolder;
+    font-size:36px ;
+
+}
+
+.cart .no2{
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+}
+
+.bottom{
+    background-color:hsl(158, 36%, 37%);
+    border-radius: 8px;
+    display: flex;
+    padding: 6%;
+    justify-content: center;
+    margin-top: 28px;
+    
+}
+
+
+
+.bottom img{
+    padding-right: 8px;
+
+}
+.bottom p{
+    color: white;
+}
+.bottom:hover{
+    cursor: pointer;
+    background-color: hsl(158, 42%, 18%);}
+

@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    background-color: hsl(212, 45%, 89%);
+    min-height: 100vh;
+    align-items: center;
+    display: flex;
+    font-size: 15px;
+}
+.box{
+    max-width: 360px;
+    margin: 0 auto;
+
+}
+.card{
+    background-color: white;
+    border-radius: 18px;
+    padding:18px;
+    text-align: center;
+    margin: o 1em;
+
+}
+.card img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.title{
+    padding: 22px 10px;
+    
+}
+.title h2{
+    padding-bottom: 15px;
+    color:  hsl(218, 44%, 22%);
+}
+
+.title p{
+    color: hsl(216, 15%, 48%);
+   
+}

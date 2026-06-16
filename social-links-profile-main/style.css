@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+     min-height: 100vh;
+     margin: 0 auto;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: black;
+}
+
+.mainbox {
+    text-align: center;
+    background-color:   hsl(0, 0%, 12%);
+    color:  hsl(0, 0%, 100%);
+    margin: 50px;
+    border-radius: 20px;
+   padding: 60px;
+    font-size: 14px;
+    width:350px;
+    left: 50%;
+    right: 50%;
+   
+   
+    
+}
+
+.photo{
+    width: 100px;
+    border-radius: 50px;
+    margin-bottom: 30px;
+}
+h2{
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+.London{
+    color:hsl(75, 94%, 57%);
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+.title{
+    font-size: 16px;
+    color: hsl(0, 0%, 61%);
+    margin-bottom: 25px;
+}
+.box{
+    font-size: 16px;
+    font-width:10px;
+}
+.git{
+     background-color:  hsl(0, 0%, 20%);
+     margin-bottom: 15px;
+    border-radius: 8px;
+    padding-bottom: 14px;
+    padding-top: 14px;
+    
+
+}
+.mentor{
+     background-color:  hsl(0, 0%, 20%);
+     margin-bottom: 15px;
+    border-radius: 8px;
+    padding-bottom: 14px;
+    padding-top: 14px;
+}
+.in{
+   background-color:  hsl(0, 0%, 20%);
+     margin-bottom: 15px;
+    border-radius: 8px;
+    padding-bottom: 14px;
+    padding-top: 14px;
+}
+.twitter{
+   background-color:  hsl(0, 0%, 20%);
+     margin-bottom: 15px;
+    border-radius: 8px;
+    padding-bottom: 14px;
+    padding-top: 14px;
+}
+.ins{
+    background-color:  hsl(0, 0%, 20%);
+     margin-bottom: 15px;
+    border-radius: 8px;
+    padding-bottom: 14px;
+    padding-top: 14px;
+    font-style: none;
+}
